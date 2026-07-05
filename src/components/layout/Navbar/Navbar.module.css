@@ -1,0 +1,15 @@
+.link {
+    text-decoration: none;
+    color: #f9f9f9;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.link:hover {
+    color: #bbbbbb;    
+}
+
+.active {
+    color: #bbbbbb;
+}
