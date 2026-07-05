@@ -9,6 +9,7 @@ import LoadingMessage from "../../../../components/shared/LoadingMessage";
 import ErrorMessage from "../../../../components/shared/ErrorMessage";
 import FireMarker from "../FireMarker/FireMarker";
 import BaseTileLayer from "../BaseTileLayer/BaseTileLayer";
+import PrecipitationRadar from "../PrecipitationRadar/PrecipitationRadar";
 
 const LeafletMap = () => {
     const { temperatureRadar } = useInteractiveMapContext();
@@ -33,6 +34,7 @@ const LeafletMap = () => {
             >
                 <BaseTileLayer />
                 { temperatureRadar && <TemperatureRadar /> }
+                { temperatureRadar && <PrecipitationRadar /> }
 
                 { fires && fires.map((fire) => (
                     <FireMarker key={fire.id} fire={fire} />

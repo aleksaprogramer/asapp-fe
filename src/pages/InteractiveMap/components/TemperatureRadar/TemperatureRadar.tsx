@@ -1,7 +1,7 @@
 import { TileLayer } from "react-leaflet";
 
 const TemperatureRadar = () => {
-    const API_KEY = `b515fb5a42fe925966c11d648c912e48`;
+    const API_KEY = import.meta.env.VITE_API_KEY;
 
     return (
         <TileLayer
